@@ -225,3 +225,8 @@ fabric.properties
 !/gradle/wrapper/gradle-wrapper.jar
 
 # End of https://www.toptal.com/developers/gitignore/api/flutter,dart,androidstudio
+
+##### CUSTOM OPTIONS #####
+
+# Folder that recorded audio is saved to
+output/
